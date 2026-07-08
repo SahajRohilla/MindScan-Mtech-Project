@@ -1,0 +1,114 @@
+[
+  {
+    "true_label": "Depression",
+    "predicted": "Uncertain",
+    "confidence": 0.3062,
+    "uncertain": true,
+    "all_probs": {
+      "Depression": 0.2373,
+      "Anxiety": 0.3062,
+      "PTSD": 0.201,
+      "Normal": 0.2555
+    },
+    "severity": "Moderate",
+    "sev_method": "DSM-5 rule-based",
+    "top_pos_words": [
+      "constantly",
+      "interest ",
+      "Sleep ",
+      "lost ",
+      "I "
+    ],
+    "dsm5_aligned": [
+      "sleep "
+    ],
+    "dsm5_score": 0.083,
+    "faithful": false,
+    "conf_drop": -0.0118,
+    "summary": "Uncertain detected (LOW CONFIDENCE). Confidence: 30.6%. Severity: Moderate. Key indicators: sleep . DSM-5 alignment: 8%."
+  },
+  {
+    "true_label": "Anxiety",
+    "predicted": "Uncertain",
+    "confidence": 0.3254,
+    "uncertain": true,
+    "all_probs": {
+      "Depression": 0.2193,
+      "Anxiety": 0.3254,
+      "PTSD": 0.2135,
+      "Normal": 0.2417
+    },
+    "severity": "Unknown",
+    "sev_method": "DSM-5 rule-based",
+    "top_pos_words": [
+      "I ",
+      "everything",
+      "attacks ",
+      ". ",
+      "tense "
+    ],
+    "dsm5_aligned": [
+      "tense ",
+      "panic ",
+      "worrying "
+    ],
+    "dsm5_score": 0.214,
+    "faithful": false,
+    "conf_drop": 0.0458,
+    "summary": "Uncertain detected (LOW CONFIDENCE). Confidence: 32.5%. Severity: Unknown. Key indicators: tense , panic , worrying . DSM-5 alignment: 21%."
+  },
+  {
+    "true_label": "PTSD",
+    "predicted": "Uncertain",
+    "confidence": 0.3094,
+    "uncertain": true,
+    "all_probs": {
+      "Depression": 0.2359,
+      "Anxiety": 0.3094,
+      "PTSD": 0.2045,
+      "Normal": 0.2502
+    },
+    "severity": "Unknown",
+    "sev_method": "DSM-5 rule-based",
+    "top_pos_words": [
+      "I ",
+      "keep ",
+      "everyone ",
+      "around ",
+      "accident"
+    ],
+    "dsm5_aligned": [
+      "me"
+    ],
+    "dsm5_score": 0.071,
+    "faithful": false,
+    "conf_drop": -0.0111,
+    "summary": "Uncertain detected (LOW CONFIDENCE). Confidence: 30.9%. Severity: Unknown. Key indicators: me. DSM-5 alignment: 7%."
+  },
+  {
+    "true_label": "Normal",
+    "predicted": "Uncertain",
+    "confidence": 0.3308,
+    "uncertain": true,
+    "all_probs": {
+      "Depression": 0.2182,
+      "Anxiety": 0.3308,
+      "PTSD": 0.1944,
+      "Normal": 0.2567
+    },
+    "severity": "Unknown",
+    "sev_method": "DSM-5 rule-based",
+    "top_pos_words": [
+      "and ",
+      "have ",
+      "work",
+      "been ",
+      "positive "
+    ],
+    "dsm5_aligned": [],
+    "dsm5_score": 0.0,
+    "faithful": false,
+    "conf_drop": 0.0079,
+    "summary": "Uncertain detected (LOW CONFIDENCE). Confidence: 33.1%. Severity: Unknown. Key indicators: See SHAP. DSM-5 alignment: 0%."
+  }
+]

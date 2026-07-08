@@ -1,0 +1,65 @@
+{
+  "biobert": {
+    "accuracy": 0.6667,
+    "precision_macro": 0.75,
+    "recall_macro": 0.75,
+    "f1_macro": 0.6667,
+    "f1_weighted": 0.6667,
+    "f1_depression": 0.6667,
+    "f1_anxiety": 0.6667,
+    "f1_ptsd": 0.0,
+    "f1_normal": 0.0,
+    "auc_roc": null,
+    "model": "MINDSCAN (BioBERT)"
+  },
+  "baselines": {
+    "accuracy": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.3333
+    },
+    "precision_macro": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.1667
+    },
+    "recall_macro": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.1667
+    },
+    "f1_macro": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.1667
+    },
+    "f1_weighted": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.3333
+    },
+    "f1_depression": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.5
+    },
+    "f1_anxiety": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.0
+    },
+    "f1_ptsd": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.0
+    },
+    "f1_normal": {
+      "Logistic Regression": 0.0,
+      "LinearSVC": 0.0
+    },
+    "auc_roc": {
+      "Logistic Regression": NaN,
+      "LinearSVC": NaN
+    }
+  },
+  "cv_results": {
+    "mean_f1": 0.3958,
+    "std_f1": 0.0208,
+    "all_folds": [
+      0.375,
+      0.4167
+    ]
+  }
+}
